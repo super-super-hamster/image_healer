@@ -20,3 +20,7 @@ node_modules/
 
 # Rust
 rust/target/
+
+# C++ / CMake
+cmake-build-*/
+compile_commands.json

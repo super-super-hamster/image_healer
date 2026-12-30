@@ -1,7 +1,0 @@
-[package]
-name = "image-healer-server"
-version.workspace = true
-edition.workspace = true
-
-[dependencies]
-image-healer-core = { path = "../core" }

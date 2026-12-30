@@ -1,4 +1,0 @@
-[package]
-name = "image-healer-core"
-version.workspace = true
-edition.workspace = true
